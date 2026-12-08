@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghacheck"
+version = "0.1.0"
+description = "Zero-dependency security & hygiene linter for GitHub Actions workflows"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "rfc1180", email = "249310609+rfc1180@users.noreply.github.com"},
+]
+keywords = ["github-actions", "security", "linter", "ci-cd", "devsecops", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+ghacheck = "ghacheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rfc1180/ghacheck"
+Repository = "https://github.com/rfc1180/ghacheck"
+Issues = "https://github.com/rfc1180/ghacheck/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
